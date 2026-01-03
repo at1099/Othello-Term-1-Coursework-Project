@@ -1,0 +1,295 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.4">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="2033" dy="1754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="sbgWUn8k0CunfoJKodLr-2" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-30">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="For choosing position to play in (after checks that there is a possible valid move)" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-5" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;" target="sbgWUn8k0CunfoJKodLr-6" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-8" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="WIyWlLk6GJQsqaUBKTNV-11" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-6" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Is board[row][column] empty and a legal move?" vertex="1">
+          <mxGeometry height="80" width="100" x="510" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-3" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="WIyWlLk6GJQsqaUBKTNV-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-7" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Select next row (starting at index 0)" vertex="1">
+          <mxGeometry height="40" width="120" x="500" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-10" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="562.5" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-11" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Create duplicate of the board, and replace board[row][column] with the light piece, and run change_counters function" vertex="1">
+          <mxGeometry height="70" width="160" x="480" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-4" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="WIyWlLk6GJQsqaUBKTNV-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-12" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Select next column (starting at index 0)" vertex="1">
+          <mxGeometry height="40" width="120" x="500" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-1" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="WIyWlLk6GJQsqaUBKTNV-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;" value="Start AI_turn" vertex="1">
+          <mxGeometry height="80" width="120" x="500" y="-130" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-26" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-33" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="400" />
+              <mxPoint x="350" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-27" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="WIyWlLk6GJQsqaUBKTNV-12" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-6" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Is current column index the same as the size of the board?" vertex="1">
+          <mxGeometry height="80" width="100" x="370" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-16" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-19" connectable="0" parent="sbgWUn8k0CunfoJKodLr-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-20" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="WIyWlLk6GJQsqaUBKTNV-12" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="670" />
+              <mxPoint x="690" y="320" />
+            </Array>
+            <mxPoint x="680" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-7" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Is piece dark?" vertex="1">
+          <mxGeometry height="80" width="100" x="510" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-11" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="562.5" y="620" as="sourcePoint" />
+            <mxPoint x="562.5" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-14" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-13" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Iterate through all rows and columns&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="120" x="500" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-17" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-18" connectable="0" parent="sbgWUn8k0CunfoJKodLr-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
+          <mxGeometry relative="1" x="0.04" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-21" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-23" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="585" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-15" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Are row and column iterations both equal to size of board" vertex="1">
+          <mxGeometry height="80" width="100" x="350" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-22" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;" value="End of AI_turn (and game)" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-24" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-23" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Select this square and place there (AI wins)" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-31" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-33">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-30" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="AI try to find winning move" vertex="1">
+          <mxGeometry height="40" width="120" x="500" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-32" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="WIyWlLk6GJQsqaUBKTNV-7" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-35" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="sbgWUn8k0CunfoJKodLr-34" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-33" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Is current row index the same as the size of the board?" vertex="1">
+          <mxGeometry height="80" width="100" x="510" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-1" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="sbgWUn8k0CunfoJKodLr-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sbgWUn8k0CunfoJKodLr-34" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="No move available to win game" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-30" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Block any move that other player can make to win" vertex="1">
+          <mxGeometry height="40" width="120" x="170" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-2" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;" target="a2TjMSX-R3KEd4qg4QKX-13" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-20" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-3" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-8" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-4" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Is board[row][column] empty?" vertex="1">
+          <mxGeometry height="80" width="100" x="50" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-5" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-7" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-32">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-8" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Create duplicate of the board, and replace board[row][column] with a dark piece, and run change_counters function" vertex="1">
+          <mxGeometry height="70" width="160" x="20" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-9" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-10" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Select next column (starting at index 0)" vertex="1">
+          <mxGeometry height="40" width="120" x="40" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-11" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-27" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-110" y="370" />
+              <mxPoint x="-110" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-12" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-10" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-13" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Is current index the same as the size of the board?" vertex="1">
+          <mxGeometry height="80" width="100" x="-90" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-18" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="102.5" y="535" as="sourcePoint" />
+            <mxPoint x="102.5" y="535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-25" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-6" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="155" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-26" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-47" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-30" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-27" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Is current index the same as the size of the board?" vertex="1">
+          <mxGeometry height="80" width="100" x="50" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-6" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Select next row (starting at index 0)" vertex="1">
+          <mxGeometry height="40" width="120" x="40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-36" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-33" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-37" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-41" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-40" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-31" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Is square light?" vertex="1">
+          <mxGeometry height="80" width="100" x="-110" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-35" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-32" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Iterate through each square on the new duplicate board" vertex="1">
+          <mxGeometry height="40" width="120" x="40" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-44" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-43" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-45" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-32" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-33" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Is this the last square on the board" vertex="1">
+          <mxGeometry height="80" width="100" x="-240" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-42" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="a2TjMSX-R3KEd4qg4QKX-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-41" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="This is not a winning move for dark, continue searching" vertex="1">
+          <mxGeometry height="40" width="120" x="-120" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-43" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;" value="End of AI_turn (had to block opponent&#39;s winning move)" vertex="1">
+          <mxGeometry height="80" width="120" x="-250" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-47" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Opponent cannot win on the next move" vertex="1">
+          <mxGeometry height="40" width="120" x="-120" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-48" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-200" y="70" as="sourcePoint" />
+            <mxPoint x="-150" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-63" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="a2TjMSX-R3KEd4qg4QKX-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="2scLhSiafm50jGFPFHI5-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-298" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2TjMSX-R3KEd4qg4QKX-62" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Select next best square to play in" vertex="1">
+          <mxGeometry height="40" width="120" x="-270" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="2scLhSiafm50jGFPFHI5-2" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="2scLhSiafm50jGFPFHI5-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="2scLhSiafm50jGFPFHI5-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2scLhSiafm50jGFPFHI5-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;" value="Run find_best_move function" vertex="1">
+          <mxGeometry height="40" width="120" x="-430" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="2scLhSiafm50jGFPFHI5-4" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="2scLhSiafm50jGFPFHI5-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="2scLhSiafm50jGFPFHI5-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2scLhSiafm50jGFPFHI5-1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;" value="Play the random choice from the list of best moves" vertex="1">
+          <mxGeometry height="60" width="120" x="-430" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="2scLhSiafm50jGFPFHI5-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;" value="End of AI_turn, other player&#39;s turn" vertex="1">
+          <mxGeometry height="80" width="120" x="-430" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="2scLhSiafm50jGFPFHI5-5" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="200" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

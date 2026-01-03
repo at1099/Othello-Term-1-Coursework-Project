@@ -1,0 +1,203 @@
+﻿OTHELLO USER MANUAL
+
+Introduction:
+This manual explains how to install, run, and use this Othello web application built using Python and Flask. It also explains how the API works so that you can customise your own GUI for the game.
+
+Installation Instructions:
+Requirements
+• Python 3.10+
+
+• Pip
+
+• Flask (pip install flask)
+
+Recommended
+
+• Visual Studio Code
+
+• VS Code extensions:
+
+• Python
+
+• Pylance
+
+Project Folder Structure
+
+• HTML files in templates/
+
+• JS/CSS in static/
+
+Installing Dependencies
+
+Open a terminal inside your project folder and run:
+pip install flask
+
+Running the Program
+Start Flask in the terminal:
+
+flask run
+
+
+Or if this fails:
+
+python -m flask run
+
+
+When successful you will see:
+
+Running on http:// ip:selected port 
+
+Open the website by opening a browser and typing in the above url
+Running the Game on Several Devices
+
+Run Flask like this:
+
+flask run --host=0.0.0.0
+
+
+Then on any device connected to the same Wi-Fi, open:
+
+http://YOUR.LOCAL.IP:port
+
+
+Using the Website
+Starting Othello
+
+• The game loads an empty 8×8 board with the four starting pieces in the centre.
+
+• Black moves first
+
+• Click a legal square to place a disc.
+
+• All opponent pieces trapped between your new disc and another of your discs get flipped.
+
+• The game ends when neither player can make a legal move, or the board is full
+
+Buttons
+• Reset → restart the game
+
+• Save → save board + turn to a file (JSON or text)
+
+• Load → restore a previous game state
+
+API Documentation
+
+• GET /
+Purpose: Returns the homepage
+       Response: Serves index.html
+       
+• GET /move?x=<column>&y=<row>
+       Purpose: Makes a move on the board at the given coordinates
+       Parameters: x (column) and y (row)
+       
+What this route does internally:
+o Converts coordinates to 0-based index
+o Checks if move is legal
+o Flips counters
+o Updates player turn
+o Checks for skipped turns
+o Checks if game ends
+
+Possible JSON responses:
+o Successful move
+{
+  "status": "success",
+  "board": [...],
+  "player": "Light"
+}
+o Illegal move
+{
+  "status": "fail",
+  "message": "Illegal move"
+}
+o Game finished
+{
+  "finished": "Game Over, Dark: 33, Light: 31. Dark wins!!",
+  "board": [...]
+}
+
+• GET /save
+       Purpose: Saves the current game state to save.json
+       Saves data:
+o Board layout
+o Current player
+o Opposing player
+o Move counter
+o Failed turn count
+Example response:
+{
+  "status": "success",
+  "message": "Game saved!"
+}
+
+• GET /load
+       Purpose: Loads the saved game from save.json.
+Example response if save exists:
+{
+  "status": "success",
+  "message": "Game loaded!",
+  "board": [...],
+  "player": "Dark "
+}
+
+       If no save exists:
+{
+  "status": "fail",
+  "message": "No saved game found."
+}
+
+Data Structures
+Board
+The board is an 8×8 list of lists:
+Example:
+[
+  ["None ", "None ", ..., "None "],
+  ...,
+  ["Dark ", "Light", ...]
+]
+
+Players
+Two players represented by strings (space after dark for ease of viewing of the original text-based board):
+• "Dark "
+• "Light"
+
+Appendix A: AI Test Suite and Results
+
+Overview
+The AI was tested using pytest on completed Stage 3. The tests were created to verify that the AI:
+• Selects only legal moves
+• Prioritizes moves that maximize Light counters
+• Handles edge cases, such as full board, empty board, and corner moves
+• Handles multiple equally good moves randomly
+• Returns output consistently as tuple or None if no moves exist
+
+Tests Included
+TestPurposetest_find_best_move_empty_boardAI selects a move on an empty boardtest_find_best_move_full_boardAI returns None when no moves are availabletest_find_best_move_single_optionAI chooses the only available movetest_multiple_best_movesAI randomly chooses among equally good movestest_best_move_increases_light_countAI increases light counters when making a movetest_edge_and_corner_movesAI correctly selects edge and corner movestest_return_typeAI returns a tuple if a move existstest_no_movesAI returns None when no moves are possible
+Test Method
+• Boards were created as empty, partially full or full
+• Monkeypatching was used to simulate legal moves and counter changes
+• Each test asserts that the AI selects legal moves, maximises counters, or returns None appropriately.
+Command used to run tests: pytest -v
+
+Results
+============================= test session starts ==============================
+collected 8 items
+
+test_game.py::test_find_best_move_empty_board PASSED
+test_game.py::test_find_best_move_full_board PASSED
+test_game.py::test_find_best_move_single_option PASSED
+test_game.py::test_multiple_best_moves PASSED
+test_game.py::test_best_move_increases_light_count PASSED
+test_game.py::test_edge_and_corner_moves PASSED
+test_game.py::test_return_type PASSED
+test_game.py::test_no_moves PASSED
+
+============================== 8 passed in 0.15s ===============================
+All tests passed successfully, confirming the AI behaves correctly in all tested scenarios
+
+
+Future Improvements
+• The website only refreshes after a human and AI move, making it more confusing and less aesthetic
+• The AI will not prioritise blocking a possible winning move for the opponent in favour of getting more light counters on the board
+
+
